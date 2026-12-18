@@ -746,7 +746,7 @@ const Header = ({ user, studentDetails, onMobileMenuClick }) => {
               cursor: 'pointer',
             }}
           >
-            {Icons.menu}
+          <Menu />
           </button>
         )}
         <div>
