@@ -740,7 +740,7 @@ const Header = ({ user, studentDetails, onMobileMenuClick }) => {
             onClick={onMobileMenuClick}
             className="btn-primary"
             style={{
-              width: 36, height: 36, borderRadius: 8, background: 'transparent',
+              width: 36, height: 36, borderRadius: 8,
               border: `1px solid ${t.border}`, color: t.text,
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               cursor: 'pointer',
